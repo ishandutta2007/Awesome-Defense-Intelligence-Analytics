@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Gotham](https://palantir.com)**  
-
-  Enterprise defense and intelligence operating system integrating multi-source sensor, geospatial, and unstructured data into a unified ontology for mission planning, target analysis, and link discovery.
-
-
-
-- **[Maltego](https://maltego.com)**  
-
-  Graphical link analysis and OSINT investigation platform enabling analysts to visually map relationships across people, domains, IP addresses, social profiles, and corporate entities via automated transforms.
-
-
-
-- **[i2 Analyst's Notebook (Harris / formerly IBM i2)](https://i2group.com)**  
-
-  Visual intelligence analysis and investigation suite allowing defense, law enforcement, and financial investigators to uncover hidden networks, temporal patterns, and communication links in complex datasets.
-
-
-
-- **[Recorded Future](https://recordedfuture.com)**  
-
-  Real-time intelligence cloud combining automated data collection across open, dark web, and technical sources with NLP and knowledge graphs to monitor geopolitical, cyber, and supply-chain threats.
-
-
-
-- **[Babel Street](https://babelstreet.com)**  
-
-  AI-enabled multilingual data-to-knowledge platform offering persistent search, entity screening, cross-lingual NLP, and global OSINT monitoring for defense and national security missions.
-
-
-
-- **[Sayari](https://sayari.com)**  
-
-  Commercial corporate and trade intelligence graph mapping global beneficial ownership, corporate registries, customs manifests, and supply-chain networks to uncover sanctions evasion and financial risk.
-
-
-
-- **[Fivecast](https://fivecast.com)**  
-
-  Open-source intelligence (OSINT) collection and AI risk-analytics platform engineered for defense, intelligence, and law enforcement to analyze surface, deep, and dark web media.
-
-
-
-- **[Kharon](https://kharon.com)**  
-
-  Research and data analytics platform focused on global security threats, export controls, forced labor exposure, and sanctions risk mapping across complex corporate networks.
-
-
-
-- **[Primer AI](https://primer.ai)**  
-
-  AI-native intelligence analysis platform utilizing large language models and NLP to ingest, summarize, extract entities from, and synthesize massive volumes of defense and OSINT documents.
-
-
-
-- **[Vannevar Labs](https://vannevarlabs.com)**  
-
-  Defense technology company building AI-powered data collection, translation, and sensemaking tools to give national security teams visibility into global information environments.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| --- | --- | --- | --- | --- |
+| **[Palantir Gotham](https://palantir.com)** | Enterprise defense and intelligence operating system integrating multi-source sensor, geospatial, and unstructured data into a unified ontology for mission planning, target analysis, and link discovery. | ~$7,300/mo per server core (G-Cloud) / $140,000+ perpetual | No public free tier; case-by-case PoC/pilot for qualified gov/enterprise | ~$380B–$480B market cap / $7.29B TTM revenue (FY25: $4.48B) |
+| **[Recorded Future](https://recordedfuture.com)** | Real-time intelligence cloud combining automated data collection across open, dark web, and technical sources with NLP and knowledge graphs to monitor geopolitical, cyber, and supply-chain threats. | ~$40,000–$60,000/yr (single-module entry) | 30-day free trial for SIEM integrations (Sentinel/Splunk); free public Malware Sandbox & browser extension | $2.65B acquisition valuation (Mastercard) / ~$300M annual revenue |
+| **[Vannevar Labs](https://vannevarlabs.com)** | Defense technology company building AI-powered data collection, translation, and sensemaking tools to give national security teams visibility into global information environments. | Quote-based B2G/enterprise (AWS GovCloud / FedRAMP High) | No public free tier; structured pilot/evaluation for defense/gov clients | ~$1.5B valuation / ~$3M–$11M+ est. ARR (up to $99M DoD DIU ceiling) |
+| **[Sayari](https://sayari.com)** | Commercial corporate and trade intelligence graph mapping global beneficial ownership, corporate registries, customs manifests, and supply-chain networks to uncover sanctions evasion and financial risk. | Quote-based enterprise B2B (cloud, API, or private enclave) | No public free tier; live demo/walkthrough by request | $235M TPG Growth majority investment (hundreds of millions valuation) |
+| **[Primer AI](https://primer.ai)** | AI-native intelligence analysis platform utilizing large language models and NLP to ingest, summarize, extract entities from, and synthesize massive volumes of defense and OSINT documents. | Quote-based enterprise/gov (AWS Secret Region / enclaves) | No public free tier; scheduled PoC/demo for federal/commercial teams | $237M total funding (Series D) / ~$14.5M–$47.7M est. annual revenue |
+| **[Maltego](https://maltego.com)** | Graphical link analysis and OSINT investigation platform enabling analysts to visually map relationships across people, domains, IP addresses, social profiles, and corporate entities via automated transforms. | ~€3,000/yr (Professional) | Forever-free Basic plan (24 results/transform, 200 credits/mo; Basic+ vetted: 1,000 credits/mo) | $100M+ Charlesbank investment / ~$18.5M est. ARR |
+| **[Fivecast](https://fivecast.com)** | Open-source intelligence (OSINT) collection and AI risk-analytics platform engineered for defense, intelligence, and law enforcement to analyze surface, deep, and dark web media. | Quote-based enterprise (gov packages up to $500k) | No public free tier; vetted demo/consultation by request | ~$78M Series A valuation / ~$17M–$21M est. ARR |
+| **[Babel Street](https://babelstreet.com)** | AI-enabled multilingual data-to-knowledge platform offering persistent search, entity screening, cross-lingual NLP, and global OSINT monitoring for defense and national security missions. | Quote-based enterprise / API tiers (Starter, Medium, Large) | 5-day free trial for Babel Street Match; no free tier for core Insights suite | ~$30M–$55M est. annual revenue (Veritas Capital backed) |
+| **[i2 Analyst's Notebook (Harris / formerly IBM i2)](https://i2group.com)** | Visual intelligence analysis and investigation suite allowing defense, law enforcement, and financial investigators to uncover hidden networks, temporal patterns, and communication links in complex datasets. | ~$7,000+/yr (annual subscription) | No public free tier; live product demo by request | Subsidiary of Constellation Software ($13B+ parent rev); standalone rev undisclosed |
+| **[Kharon](https://kharon.com)** | Research and data analytics platform focused on global security threats, export controls, forced labor exposure, and sanctions risk mapping across complex corporate networks. | Quote-based enterprise B2B/DaaS | No public free tier; corporate demo by request | Privately held (Barclays-backed); revenue & valuation undisclosed |
 
 
 
