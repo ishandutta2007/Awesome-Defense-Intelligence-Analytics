@@ -1,46 +1,45 @@
-# Awesome-Defense-Intelligence-Analytics
+<div align="center">
 
-## Top Defense & Intelligence Analytics Ecosystem
+![Awesome Defense & Intelligence Analytics Banner](assets/banner.svg)
 
+<p>
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Defense-Intelligence-Analytics/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Defense-Intelligence-Analytics?style=flat-square&color=gold" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+</div>
 
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
+# 🛡️ Awesome Defense & Intelligence Analytics
 
-*Focused on All-Source Intelligence Fusion, Link Analysis, OSINT Reconnaissance, Corporate & Supply-Chain Graph Intelligence, Geospatial Tracking & Threat Intelligence*  
-
+**Curated List of Defense Intelligence Analytics, OSINT, Link Analysis, GEOINT & Threat Intelligence Platforms (SaaS & Open-Source)**  
+*Keywords: Defense Intelligence Analytics, All-Source Intelligence Fusion, OSINT Reconnaissance, Corporate & Supply-Chain Graph Intelligence, Geospatial Tracking (GEOINT), Threat Intelligence Platforms (TIP), Sanctions & Illicit Finance Screening*  
 **Last updated: December 2026**
 
+This repository tracks notable **SaaS/commercial platforms** and **open-source GitHub projects** for **Defense & Intelligence Analytics**. These tools fuse multi-source structured and unstructured intelligence (OSINT, SIGINT, GEOINT, FININT), construct entity-relationship knowledge graphs, perform visual link analysis, uncover illicit networks and sanctions evasion, monitor global geopolitical events in real time, and automate intelligence synthesis across defense, national security, and threat intelligence teams.
 
+🤝 **Contributions welcome!** Open a PR to add or update entries. Keep descriptions factual and link to official sites or repositories.
 
-This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Defense & Intelligence Analytics**. These tools fuse multi-source structured and unstructured intelligence (OSINT, SIGINT, GEOINT, FININT), construct entity-relationship knowledge graphs, perform visual link analysis, uncover illicit networks and sanctions evasion, monitor global geopolitical events in real time, and automate intelligence synthesis across defense, national security, and threat intelligence teams.
+---
 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [🏢 SaaS / Hosted Platforms](#-saas--hosted-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-**Examples** include Palantir Gotham, Maltego, i2 (IBM / Harris), Recorded Future, Babel Street, Sayari, Fivecast, Kharon, Primer AI, and Vannevar Labs (the category leaders). 
+---
 
+## 📊 Sector Overview & Market Dynamics
 
+- **Estimated Market Size:** The global Defense & Intelligence Analytics market is valued at approximately **$11.8B–$13.3B in 2026** (up from ~$10.4B–$12.3B in 2025), with broader military AI and defense analytics ecosystems reaching **$48.6B in 2026**, growing at a **9.3%–13.2% CAGR** (and 15%+ in AI-driven software fusion).
+- **Market Structure (Moderately Concentrated):** The sector is **moderately concentrated**—a small tier of defense primes and category leaders (e.g., Palantir, Recorded Future/Mastercard, Lockheed Martin, Northrop Grumman) anchor core government contracts, while a **fragmented ecosystem** of specialized OSINT, corporate-graph, and AI analytics vendors competes aggressively for agency and enterprise budgets.
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, entity resolution, graph link analysis, OSINT reconnaissance, threat intelligence platforms (TIPs), and geospatial intelligence — ideal for intelligence analysts, OSINT researchers, threat hunters, and defense engineers.
+---
 
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## 🏢 SaaS / Hosted Platforms
 
 | Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | --- | --- | --- | --- | --- |
@@ -55,138 +54,99 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[i2 Analyst's Notebook (Harris / formerly IBM i2)](https://i2group.com)** | Visual intelligence analysis and investigation suite allowing defense, law enforcement, and financial investigators to uncover hidden networks, temporal patterns, and communication links in complex datasets. | ~$7,000+/yr (annual subscription) | No public free tier; live product demo by request | Subsidiary of Constellation Software ($13B+ parent rev); standalone rev undisclosed |
 | **[Kharon](https://kharon.com)** | Research and data analytics platform focused on global security threats, export controls, forced labor exposure, and sanctions risk mapping across complex corporate networks. | Quote-based enterprise B2B/DaaS | No public free tier; corporate demo by request | Privately held (Barclays-backed); revenue & valuation undisclosed |
 
+---
 
+## 🔓 Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+Sorted by GitHub stars (descending).
 
-
-
-- **[OpenCTI (Open Cyber Threat Intelligence Platform)](https://github.com)**  
-
-  Flagship open-source intelligence platform for structuring, storing, organizing, and visualizing technical and non-technical threat intelligence using a STIX 2.1 knowledge graph.
-
-
-
-- **[MISP (Malware Information Sharing Platform & Threat Sharing)](https://github.com)**  
-
-  Widely deployed open-source threat intelligence and sharing platform enabling defense, CERT, and intelligence communities to correlate indicators, attributes, and geopolitical threat events.
-
-
-
-- **[SpiderFoot](https://github.com)**  
-
-  Automated open-source OSINT reconnaissance tool integrating with over 200 data sources to map attack surfaces, IP/domain infrastructure, data breaches, and entity links.
-
-
-
-- **[Recon-ng](https://github.com)**  
-
-  Full-featured, modular open-source web reconnaissance framework written in Python providing a Metasploit-like environment for structured OSINT gathering and reporting.
-
-
-
-- **[theHarvester](https://github.com)**  
-
-  Essential open-source intelligence gathering utility for collecting emails, subdomains, hosts, employee names, and open ports from public search engines and passive DNS sources.
-
-
-
-- **[Amass (OWASP Amass)](https://github.com)**  
-
-  In-depth open-source attack surface mapping and asset discovery engine performing recursive DNS enumeration, ASN mapping, and infrastructure graph visualization.
-
-
-
-- **[Sherlock](https://github.com)**  
-
+- **[Sherlock](https://github.com/sherlock-project/sherlock)** [![GitHub Stars](https://img.shields.io/github/stars/sherlock-project/sherlock?style=social&color=white)](https://github.com/sherlock-project/sherlock/stargazers)  
   Popular open-source OSINT command-line tool for hunting down social media accounts and digital footprints by username across 400+ online platforms.
 
+- **[Huginn](https://github.com/huginn/huginn)** [![GitHub Stars](https://img.shields.io/github/stars/huginn/huginn?style=social&color=white)](https://github.com/huginn/huginn/stargazers)  
+  Self-hosted open-source automation agent system for continuously monitoring websites, RSS feeds, social channels, and geopolitical event triggers.
 
-
-- **[Maigret](https://github.com)**  
-
+- **[Maigret](https://github.com/soxoj/maigret)** [![GitHub Stars](https://img.shields.io/github/stars/soxoj/maigret?style=social&color=white)](https://github.com/soxoj/maigret/stargazers)  
   Advanced open-source OSINT dossier collector forked from Sherlock that checks usernames across thousands of sites and extracts associated profile metadata and links.
 
+- **[ChangeDetection.io](https://github.com/dgtlmoon/changedetection.io)** [![GitHub Stars](https://img.shields.io/github/stars/dgtlmoon/changedetection.io?style=social&color=white)](https://github.com/dgtlmoon/changedetection.io/stargazers)  
+  Open-source web page change monitoring and alerting tool useful for tracking silent updates to government advisories, sanctions lists, and target domains.
 
+- **[SpiderFoot](https://github.com/smicallef/spiderfoot)** [![GitHub Stars](https://img.shields.io/github/stars/smicallef/spiderfoot?style=social&color=white)](https://github.com/smicallef/spiderfoot/stargazers)  
+  Automated open-source OSINT reconnaissance tool integrating with over 200 data sources to map attack surfaces, IP/domain infrastructure, data breaches, and entity links.
 
-- **[Social Analyzer](https://github.com)**  
-
+- **[Social Analyzer](https://github.com/qeeqbox/social-analyzer)** [![GitHub Stars](https://img.shields.io/github/stars/qeeqbox/social-analyzer?style=social&color=white)](https://github.com/qeeqbox/social-analyzer/stargazers)  
   Open-source API, web app, and CLI for analyzing and finding a person's profile across 1,000+ social media websites using string analysis and metadata correlation.
 
+- **[theHarvester](https://github.com/laramies/theHarvester)** [![GitHub Stars](https://img.shields.io/github/stars/laramies/theHarvester?style=social&color=white)](https://github.com/laramies/theHarvester/stargazers)  
+  Essential open-source intelligence gathering utility for collecting emails, subdomains, hosts, employee names, and open ports from public search engines and passive DNS sources.
 
-
-- **[Gephi](https://github.com)**  
-
-  Leading open-source network analysis and graph visualization desktop software used by intelligence analysts to explore large-scale entity networks, centrality metrics, and community clusters.
-
-
-
-- **[Neo4j Community Edition](https://github.com)**  
-
+- **[Neo4j Community Edition](https://github.com/neo4j/neo4j)** [![GitHub Stars](https://img.shields.io/github/stars/neo4j/neo4j?style=social&color=white)](https://github.com/neo4j/neo4j/stargazers)  
   High-performance open-source native graph database widely used as the backend storage and Cypher query engine for intelligence knowledge graphs, link analysis, and beneficial ownership mapping.
 
+- **[Amass (OWASP Amass)](https://github.com/owasp-amass/amass)** [![GitHub Stars](https://img.shields.io/github/stars/owasp-amass/amass?style=social&color=white)](https://github.com/owasp-amass/amass/stargazers)  
+  In-depth open-source attack surface mapping and asset discovery engine performing recursive DNS enumeration, ASN mapping, and infrastructure graph visualization.
 
-
-- **[BloodHound (Community Edition)](https://github.com)**  
-
-  Open-source graph-based attack-path and relationship analysis platform visualizing complex privilege escalations and hidden structural links inside enterprise networks.
-
-
-
-- **[Senzing / Zingg (Entity Resolution)](https://github.com)**  
-
-  Open-source machine-learning-driven entity resolution engine designed to deduplicate, link, and resolve fuzzy identities across disparate corporate, watch-list, and intelligence records.
-
-
-
-- **[Aleph (OCCRP Aleph)](https://github.com)**  
-
-  Open-source investigative data platform built by the Organized Crime and Corruption Reporting Project for indexing millions of leaked documents, corporate registries, and cross-referencing entities.
-
-
-
-- **[OpenSanctions / FollowTheMoney](https://github.com)**  
-
-  Open-source sanctions, politically exposed persons (PEP), and global entity-graph dataset and toolkit (`FollowTheMoney` ontology) for tracking illicit finance and corporate networks.
-
-
-
-- **[Apache NiFi](https://github.com)**  
-
-  Battle-tested open-source data ingestion, routing, and provenance engine originally developed by the NSA for automating secure multi-source intelligence data pipelines.
-
-
-
-- **[WorldMonitor / Worldview & OpenSky / AISHub Tools](https://github.com)**  
-
-  Open-source aviation (ADS-B) and maritime (AIS) tracking APIs and telemetry tools used in OSINT and GEOINT workflows to monitor global flight and vessel movements.
-
-
-
-- **[QGIS](https://github.com)**  
-
+- **[QGIS](https://github.com/qgis/QGIS)** [![GitHub Stars](https://img.shields.io/github/stars/qgis/QGIS?style=social&color=white)](https://github.com/qgis/QGIS/stargazers)  
   Flagship open-source Geographic Information System (GIS) for geospatial intelligence (GEOINT) mapping, satellite imagery analysis, terrain modeling, and spatial correlation.
 
+- **[OSINT Framework](https://github.com/lockfale/OSINT-Framework)** [![GitHub Stars](https://img.shields.io/github/stars/lockfale/OSINT-Framework?style=social&color=white)](https://github.com/lockfale/OSINT-Framework/stargazers)  
+  Interactive open-source directory and taxonomy of OSINT tools, datasets, and reconnaissance resources organized by intelligence discipline.
 
+- **[OpenCTI (Open Cyber Threat Intelligence Platform)](https://github.com/OpenCTI-Platform/opencti)** [![GitHub Stars](https://img.shields.io/github/stars/OpenCTI-Platform/opencti?style=social&color=white)](https://github.com/OpenCTI-Platform/opencti/stargazers)  
+  Flagship open-source intelligence platform for structuring, storing, organizing, and visualizing technical and non-technical threat intelligence using a STIX 2.1 knowledge graph.
 
-- **[Kepler.gl](https://github.com)**  
+- **[MISP (Malware Information Sharing Platform & Threat Sharing)](https://github.com/MISP/MISP)** [![GitHub Stars](https://img.shields.io/github/stars/MISP/MISP?style=social&color=white)](https://github.com/MISP/MISP/stargazers)  
+  Widely deployed open-source threat intelligence and sharing platform enabling defense, CERT, and intelligence communities to correlate indicators, attributes, and geopolitical threat events.
 
-  High-performance open-source WebGL geospatial analytics toolbox for visualizing large-scale movement trajectories, AIS/ADS-B tracks, and regional event heatmaps in the browser.
+- **[Gephi](https://github.com/gephi/gephi)** [![GitHub Stars](https://img.shields.io/github/stars/gephi/gephi?style=social&color=white)](https://github.com/gephi/gephi/stargazers)  
+  Leading open-source network analysis and graph visualization desktop software used by intelligence analysts to explore large-scale entity networks, centrality metrics, and community clusters.
 
+- **[Apache NiFi](https://github.com/apache/nifi)** [![GitHub Stars](https://img.shields.io/github/stars/apache/nifi?style=social&color=white)](https://github.com/apache/nifi/stargazers)  
+  Battle-tested open-source data ingestion, routing, and provenance engine originally developed by the NSA for automating secure multi-source intelligence data pipelines.
 
+- **[Recon-ng](https://github.com/lanmaster53/recon-ng)** [![GitHub Stars](https://img.shields.io/github/stars/lanmaster53/recon-ng?style=social&color=white)](https://github.com/lanmaster53/recon-ng/stargazers)  
+  Full-featured, modular open-source web reconnaissance framework written in Python providing a Metasploit-like environment for structured OSINT gathering and reporting.
 
-- **[IntelOwl](https://github.com)**  
+- **[ExifTool](https://github.com/exiftool/exiftool)** [![GitHub Stars](https://img.shields.io/github/stars/exiftool/exiftool?style=social&color=white)](https://github.com/exiftool/exiftool/stargazers)  
+  Essential open-source command-line utility for extracting and analyzing hidden EXIF, GPS, camera, and timestamp metadata from OSINT imagery and documents.
 
+- **[IntelOwl](https://github.com/intelowlproject/IntelOwl)** [![GitHub Stars](https://img.shields.io/github/stars/intelowlproject/IntelOwl?style=social&color=white)](https://github.com/intelowlproject/IntelOwl/stargazers)  
   Open-source Threat Intelligence and OSINT management solution that orchestrates dozens of analyzers and malware/domain scanners from a single unified API and web interface.
 
+- **[TheHive](https://github.com/TheHive-Project/TheHive)** [![GitHub Stars](https://img.shields.io/github/stars/TheHive-Project/TheHive?style=social&color=white)](https://github.com/TheHive-Project/TheHive/stargazers)  
+  Scalable open-source Security Incident Response Platform (SIRP) tightly integrated with MISP and Cortex for collaborative threat investigation and case management.
 
+- **[BloodHound (Community Edition)](https://github.com/SpecterOps/BloodHound)** [![GitHub Stars](https://img.shields.io/github/stars/SpecterOps/BloodHound?style=social&color=white)](https://github.com/SpecterOps/BloodHound/stargazers)  
+  Open-source graph-based attack-path and relationship analysis platform visualizing complex privilege escalations and hidden structural links inside enterprise networks.
 
-### Additional Strong Open-Source Options
+- **[Aleph (OCCRP Aleph)](https://github.com/alephdata/aleph)** [![GitHub Stars](https://img.shields.io/github/stars/alephdata/aleph?style=social&color=white)](https://github.com/alephdata/aleph/stargazers)  
+  Open-source investigative data platform built by the Organized Crime and Corruption Reporting Project for indexing millions of leaked documents, corporate registries, and cross-referencing entities.
 
+- **[Yeti (Your Everyday Threat Intelligence)](https://github.com/yeti-platform/yeti)** [![GitHub Stars](https://img.shields.io/github/stars/yeti-platform/yeti?style=social&color=white)](https://github.com/yeti-platform/yeti/stargazers)  
+  Open-source threat intelligence repository for organizing observables, indicators of compromise, TTPs, and threat actors into a connected knowledge graph.
 
+- **[Zingg (Entity Resolution)](https://github.com/zinggAI/zingg)** [![GitHub Stars](https://img.shields.io/github/stars/zinggAI/zingg?style=social&color=white)](https://github.com/zinggAI/zingg/stargazers)  
+  Open-source machine-learning-driven entity resolution engine designed to deduplicate, link, and resolve fuzzy identities across disparate corporate, watch-list, and intelligence records.
 
-- **[Huginn](https://github.com)** — Self-hosted open-source automation agent system for continuously monitoring websites, RSS feeds, social channels, and geopolitical event triggers.
+- **[OpenSanctions / FollowTheMoney](https://github.com/opensanctions/opensanctions)** [![GitHub Stars](https://img.shields.io/github/stars/opensanctions/opensanctions?style=social&color=white)](https://github.com/opensanctions/opensanctions/stargazers)  
+  Open-source sanctions, politically exposed persons (PEP), and global entity-graph dataset and toolkit (`FollowTheMoney` ontology) for tracking illicit finance and corporate networks.
 
-- **[ChangeDetection.io](https://github.com)** — Open-source web page change monitoring and alerting tool useful for tracking silent updates to government advisories, sanctions lists, and target domains.
+---
 
-- **[ExifTool](https://github.com)** — Essential open-source command-line utility for extracting and analyzing hidden EXIF, GPS, camera, and timestamp metadata from OSINT imagery and documents.
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Defense-Intelligence-Analytics&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Defense-Intelligence-Analytics&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Defense & Intelligence Analytics**! 🙏
+
+If you found this curated list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new tools
+- 📢 **Share** it with your OSINT, threat intelligence, and defense analytics community
+
+☕ **Buy me a coffee / Sponsor:** [GitHub Sponsors — @ishandutta2007](https://github.com/sponsors/ishandutta2007)
